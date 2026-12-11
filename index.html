@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Bad Back Club</title>
+<meta name="description" content="Strength and hip work for backs that complain. Free, private, works offline.">
+<meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#1c6ca6" media="(prefers-color-scheme:light)"><meta name="theme-color" content="#17598a" media="(prefers-color-scheme:dark)">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Bad Back Club"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta property="og:title" content="Bad Back Club"><meta property="og:description" content="Strength and hip work for backs that complain."><meta property="og:image" content="https://stinkypepper.github.io/bad-back-club/icon-512.png">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<div class="app"><main>
+<section class="view" id="v-setup" hidden>
+ <div class="field"><canvas class="fig" id="f-setup" role="img" aria-label="A person on all fours reaching one arm forward and one leg back, with a glass of water balanced on the low back"></canvas>
+ <h1>Bad Back Club</h1><p class="cue">Strength and hip work for backs that complain. In every picture, the orange line is your spine.</p></div>
+ <div class="pad" id="first" hidden>
+  <h2>Two taps first</h2><p class="cue" id="firsthow"></p><p class="cue">Open it from there and set up. That way your phone keeps your log, and it works without a signal.</p>
+  <div class="block"><button class="plain" id="here">Set up in the browser instead</button></div>
+ </div>
+ <div class="pad" id="form">
+  <div id="gear"></div>
+  <div class="block"><h3>Get checked first if you have</h3><p style="margin-top:6px">numbness around your groin or inner thighs, new weakness in a leg, trouble controlling your bladder or bowels, or pain that started with a fall.</p>
+  <label class="check"><input type="checkbox" id="ok"><span>None of these apply to me</span></label></div>
+  <div class="block"><button class="big" id="start" disabled>Set up my workouts</button>
+  <p class="soft small" style="margin-top:10px">Your log stays on this phone. No account, and nobody else can see it. This is a workout a friend put together, not medical advice.</p></div>
+ </div>
+</section>
+<section class="view pad" id="v-today" hidden></section>
+<section class="view" id="v-work" hidden><div id="hero"></div><div class="list" id="list"></div></section>
+<section class="view pad" id="v-log" hidden></section>
+<section class="view pad" id="v-more" hidden></section>
+</main>
+<nav id="nav" hidden><button data-v="today">Today</button><button data-v="work">Workout</button><button data-v="log">My log</button><button data-v="more">Settings</button></nav></div>
+<dialog id="edit" aria-labelledby="edit-h"></dialog>
+<dialog id="paste" aria-labelledby="paste-h"><h2 id="paste-h">Restore a backup</h2><p class="cue">Paste the backup you saved. It replaces everything on this phone.</p><textarea id="pasted" aria-label="Backup text"></textarea><p class="msg small" id="pastemsg" aria-live="polite"></p><button class="big" id="dopaste">Restore</button><button class="line" id="nopaste">Cancel</button></dialog>
+<noscript><p style="padding:20px">Bad Back Club needs JavaScript turned on.</p></noscript>
+<script type="module" src="app.js"></script>
+</body></html>
